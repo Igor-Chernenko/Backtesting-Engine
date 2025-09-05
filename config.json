@@ -1,0 +1,10 @@
+{
+    "ticker": "AAPL",
+    "start_date": "2022-08-26",
+    "end_date": "2023-12-29",
+
+    "initial_capital": 10000,
+    "fee_rate": 0.001,
+
+    "moving_averages": [5, 20]
+}
