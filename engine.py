@@ -5,6 +5,8 @@ tracks cash, holdings, equity
 
 """
 import pandas as pd
+from datetime import datetime
+
 from strategy import strategy
 
 def start_engine(data: pd.DataFrame, initial_capital: float, fee_rate: float):
@@ -15,6 +17,7 @@ def start_engine(data: pd.DataFrame, initial_capital: float, fee_rate: float):
 
     equity = initial_capital
     equity_tracking = []
+
 
     for date, row in data.iterrows():
         current_price = float(row['Adj Close'])

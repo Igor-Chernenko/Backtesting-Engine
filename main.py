@@ -10,6 +10,7 @@ from datetime import datetime
 from data import collect_data
 from engine import start_engine
 from plots import plot_ema_data, plot_equity
+from metrics import calculate_metrics
 
 with open("config.json") as file:
     config:dict = json.load(file)
@@ -26,3 +27,4 @@ except(ValueError):
 complete_data = start_engine(data, config["initial_capital"], config["fee_rate"])
 plot_ema_data(complete_data, config["ticker"])
 plot_equity(complete_data)
+print(calculate_metrics(complete_data, config["initial_capital"] ))
